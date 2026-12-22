@@ -58,13 +58,6 @@
       <scope>runtime</scope>
       <version>${platform.version}</version>
     </dependency>
-    <!-- repeat from application-mocca-calendar-ui;
-        not sure why this is needed here again -->
-    <dependency>
-      <groupId>org.slf4j</groupId>
-      <artifactId>slf4j-api</artifactId>
-      <scope>runtime</scope>
-    </dependency>
     <!-- The wiki the tests run against needs commons-lang 2 at runtime, but the parent POM restricts it to the test
          scope, which keeps it out of the packaged wiki. -->
     <dependency>
@@ -84,22 +77,6 @@
       <artifactId>xwiki-platform-panels-test-pageobjects</artifactId>
       <version>${platform.version}</version>
       <scope>test</scope>
-    </dependency>
-    <!-- Needed by WebDriverManager to download the browser driver; it only gets it through the docker-java
-         libraries, which the parent POM excludes. -->
-    <dependency>
-      <groupId>org.apache.httpcomponents.client5</groupId>
-      <artifactId>httpclient5</artifactId>
-      <version>5.6.3</version>
-      <scope>test</scope>
-      <exclusions>
-        <!-- httpclient5 asks for a newer slf4j-api than the one managed by the parent POM, which breaks the upper
-             bounds check; the managed slf4j-api is API-compatible. -->
-        <exclusion>
-          <groupId>org.slf4j</groupId>
-          <artifactId>slf4j-api</artifactId>
-        </exclusion>
-      </exclusions>
     </dependency>
   </dependencies>
   <build>

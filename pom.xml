@@ -23,7 +23,7 @@
   <parent>
     <groupId>org.xwiki.contrib</groupId>
     <artifactId>parent-platform</artifactId>
-    <version>12.10-12</version>
+    <version>13.10-7</version>
   </parent>
   <artifactId>application-mocca-calendar</artifactId>
   <version>2.9.14-SNAPSHOT</version>
@@ -95,11 +95,6 @@
           <exclusion>
             <groupId>com.sun.mail</groupId>
             <artifactId>javax.mail</artifactId>
-          </exclusion>
-          <!-- Use the slf4j version bundled in XWiki. -->
-          <exclusion>
-            <groupId>org.slf4j</groupId>
-            <artifactId>slf4j-api</artifactId>
           </exclusion>
         </exclusions>
       </dependency>

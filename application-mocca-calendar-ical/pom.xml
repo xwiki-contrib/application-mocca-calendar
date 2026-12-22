@@ -30,8 +30,6 @@
   <description>Add iCal export to Mocca Calendar</description>
   <packaging>xar</packaging>
   <properties>
-    <!-- Don't run CLIRR here since there's no Java code. -->
-    <xwiki.clirr.skip>true</xwiki.clirr.skip>
     <!-- Name to display by the Extension Manager -->
     <xwiki.extension.name>Mocca Calendar iCal export</xwiki.extension.name>
   </properties>

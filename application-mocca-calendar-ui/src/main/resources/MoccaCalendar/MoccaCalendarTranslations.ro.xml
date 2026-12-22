@@ -188,41 +188,4 @@ rendering.macro.moccacalendar.parameter.date.description=Ziua (de la 1 la 31) a 
 rendering.macro.moccacalendar.parameter.eventLimit.name=Limită de evenimente
 rendering.macro.moccacalendar.parameter.eventLimit.description=Stabilește o limită pentru afișarea zilnică a evenimentelor. Evenimentele suplimentare apar într-un popover. Dacă este 'false' (implicit), sunt afișate toate evenimentele; dacă este 'true', acestea sunt restricționate la înălțimea celulei zilei.
 </content>
-  <object>
-    <name>MoccaCalendar.MoccaCalendarTranslations</name>
-    <number>0</number>
-    <className>XWiki.TranslationDocumentClass</className>
-    <guid>f5d1be7a-4a54-44f5-b263-4bc248308297</guid>
-    <class>
-      <name>XWiki.TranslationDocumentClass</name>
-      <customClass/>
-      <customMapping/>
-      <defaultViewSheet/>
-      <defaultEditSheet/>
-      <defaultWeb/>
-      <nameField/>
-      <validationScript/>
-      <scope>
-        <cache>0</cache>
-        <disabled>0</disabled>
-        <displayType>select</displayType>
-        <freeText>forbidden</freeText>
-        <largeStorage>0</largeStorage>
-        <multiSelect>0</multiSelect>
-        <name>scope</name>
-        <number>1</number>
-        <prettyName>Scope</prettyName>
-        <relationalStorage>0</relationalStorage>
-        <separator> </separator>
-        <separators>|, </separators>
-        <size>1</size>
-        <unmodifiable>0</unmodifiable>
-        <values>GLOBAL|WIKI|USER|ON_DEMAND</values>
-        <classType>com.xpn.xwiki.objects.classes.StaticListClass</classType>
-      </scope>
-    </class>
-    <property>
-      <scope>WIKI</scope>
-    </property>
-  </object>
 </xwikidoc>
